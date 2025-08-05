@@ -1,0 +1,2 @@
+loss,train_loss,iter,timestamp,checkpoint_dir_name,should_checkpoint,done,training_iteration,trial_id,date,time_this_iter_s,time_total_s,pid,hostname,node_ip,time_since_restore,iterations_since_restore
+3.354132570028305,3.313092586994171,500,1754373034,checkpoint_000000,True,True,1,fb8012e0,2025-08-05_06-50-34,33.146984338760376,33.146984338760376,1034432,ash,134.226.40.133,33.146984338760376,1
